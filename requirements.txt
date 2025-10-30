@@ -1,0 +1,16 @@
+# === Versi disesuaikan dengan environment lokal ===
+torch==2.8.0
+torchvision==0.23.0
+torchaudio==2.3.0+cu118
+--extra-index-url https://download.pytorch.org/whl/cu118
+
+# === Dependensi utama proyek ===
+numpy==2.0.2
+matplotlib==3.9.4
+pillow==11.3.0
+pytesseract==0.3.13
+pdf2image==1.17.0
+
+# === Dependensi umum tambahan ===
+packaging==25.0
+typing_extensions==4.15.0
